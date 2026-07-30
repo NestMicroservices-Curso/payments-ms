@@ -10,7 +10,7 @@ import { envs, NATS_SERVICE }       from 'src/config';
                 name: NATS_SERVICE,
                 transport: Transport.NATS,
                 options: {
-                // servers: envs.natsServers
+                    servers: envs.natsServers
                 }
             },
         ]),
@@ -21,7 +21,7 @@ import { envs, NATS_SERVICE }       from 'src/config';
                 name: NATS_SERVICE,
                 transport: Transport.NATS,
                 options: {
-                // servers: envs.natsServers
+                    servers: envs.natsServers
                 }
             },
         ])
