@@ -7,7 +7,7 @@ interface EnvVars {
 
   STRIPE_SECRET: string;
   STRIPE_SUCCESS_URL: string;
-  STRIPE_CANCEL_UR: string;
+  STRIPE_CANCEL_URL: string;
   STRIPE_WEBHOOK_SECRET: string;
   NATS_SERVERS: string[];
 }
@@ -17,7 +17,7 @@ const envsSchema = joi.object({
 
   STRIPE_SECRET: joi.string().required(),
   STRIPE_SUCCESS_URL: joi.string().required(),
-  STRIPE_CANCEL_UR: joi.string().required(),
+  STRIPE_CANCEL_URL: joi.string().required(),
   STRIPE_WEBHOOK_SECRET: joi.string().required(),
   NATS_SERVERS: joi.array().items( joi.string() ).required()
 })
@@ -40,7 +40,7 @@ export const envs = {
     port: envVars.PORT,
     stripeSecret: envVars.STRIPE_SECRET,
     stripeSuccessUrl: envVars.STRIPE_SUCCESS_URL,
-    stripeCancelUrl: envVars.STRIPE_CANCEL_UR,
+    stripeCancelUrl: envVars.STRIPE_CANCEL_URL,
     stripeWebhookSecret: envVars.STRIPE_WEBHOOK_SECRET,
     natsServers: envVars.NATS_SERVERS,
 }
